@@ -1,0 +1,8 @@
+train: 'd:/Video Analysis/archive/Veri Seti/train/images'
+val: 'd:/Video Analysis/archive/Veri Seti/val/images'
+test: 'd:/Video Analysis/archive/Veri Seti/test/images'
+
+nc: 1
+names: ["Human"]
+ 
+ 
